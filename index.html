@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>24岁, 还有两个月, 可以一搏</title>
+<style>
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: #efe9df;
+    font-family: "Microsoft YaHei", "PingFang SC", "Noto Sans SC", Arial, sans-serif;
+    padding: 36px 0;
+    color: #2f251f;
+    -webkit-font-smoothing: antialiased;
+  }
+  .deck {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 26px;
+  }
+  .card {
+    width: 1080px;
+    max-width: 96vw;
+    aspect-ratio: 3 / 4;
+    border-radius: 32px;
+    overflow: hidden;
+    position: relative;
+    padding: 82px 68px;
+    display: flex;
+    flex-direction: column;
+    box-shadow: 0 24px 58px -26px rgba(51, 36, 29, 0.26);
+  }
+  .c1 { background: linear-gradient(155deg, #f8d7ce 0%, #f1a996 58%, #d66f72 100%); color: #3a1b17; }
+  .c2 { background: linear-gradient(155deg, #fff7e8 0%, #f4d9a7 100%); color: #403016; }
+  .c3 { background: linear-gradient(155deg, #eaf2e4 0%, #b8d2b2 100%); color: #203c24; }
+  .c4 { background: linear-gradient(155deg, #ecebfa 0%, #b9b6e0 100%); color: #25244f; }
+  .c5 { background: linear-gradient(155deg, #fff0f4 0%, #efb3c5 100%); color: #502134; }
+  .c6 { background: linear-gradient(155deg, #edf6f4 0%, #a8d0cc 100%); color: #1d3f3b; }
+  .c7 { background: linear-gradient(155deg, #fff4de 0%, #e8bf83 100%); color: #422b13; }
+  .c8 { background: linear-gradient(155deg, #f5eadf 0%, #d6bfa9 100%); color: #3b2b21; }
+  .c9 { background: linear-gradient(155deg, #211b17 0%, #44302d 100%); color: #fffaf3; }
+  .badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    align-self: flex-start;
+    padding: 10px 18px;
+    border-radius: 999px;
+    background: rgba(255, 255, 255, 0.56);
+    border: 1px solid rgba(255, 255, 255, 0.46);
+    backdrop-filter: blur(8px);
+    font-size: 22px;
+    font-weight: 700;
+  }
+  .pageno {
+    position: absolute;
+    top: 38px;
+    right: 46px;
+    font-size: 20px;
+    font-weight: 700;
+    opacity: 0.42;
+    letter-spacing: 0.08em;
+  }
+  .num {
+    font-family: Georgia, "Times New Roman", serif;
+    font-style: italic;
+    font-size: 122px;
+    font-weight: 700;
+    line-height: 0.9;
+    opacity: 0.82;
+    margin-bottom: 28px;
+  }
+  h1, h2, p { margin: 0; }
+  .hero {
+    font-size: 112px;
+    font-weight: 900;
+    line-height: 1.02;
+    letter-spacing: 0;
+  }
+  h2 {
+    font-size: 66px;
+    font-weight: 900;
+    line-height: 1.12;
+    letter-spacing: 0;
+    margin-bottom: 34px;
+  }
+  .body {
+    font-size: 32px;
+    line-height: 1.58;
+    font-weight: 600;
+    opacity: 0.88;
+    max-width: 25ch;
+  }
+  .quote {
+    margin-top: 36px;
+    padding: 24px 28px;
+    border-radius: 24px;
+    background: rgba(255,255,255,0.42);
+    font-size: 28px;
+    line-height: 1.45;
+    font-weight: 700;
+  }
+  .watermark {
+    position: absolute;
+    right: 38px;
+    bottom: 34px;
+    font-size: 18px;
+    font-weight: 600;
+    opacity: 0.55;
+  }
+  .chips {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px;
+    margin-top: 34px;
+  }
+  .chip {
+    padding: 12px 22px;
+    border-radius: 999px;
+    background: rgba(255,255,255,0.42);
+    border: 1px solid rgba(255,255,255,0.5);
+    font-size: 24px;
+    font-weight: 800;
+  }
+  .dark-chip {
+    background: #f0c66f;
+    color: #241915;
+    border: 0;
+  }
+  strong { font-weight: 900; }
+  @media (max-width: 720px) {
+    body { padding: 18px 0; }
+    .card { border-radius: 20px; padding: 44px 34px; }
+    .pageno { top: 20px; right: 24px; font-size: 12px; }
+    .badge { font-size: 13px; padding: 7px 11px; }
+    .hero { font-size: clamp(42px, 11vw, 76px); }
+    h2 { font-size: clamp(32px, 8vw, 52px); margin-bottom: 20px; }
+    .num { font-size: 68px; margin-bottom: 18px; }
+    .body { font-size: clamp(18px, 4.6vw, 25px); }
+    .quote { font-size: clamp(16px, 4vw, 22px); padding: 16px 18px; }
+    .chip { font-size: 15px; padding: 8px 13px; }
+    .watermark { font-size: 11px; right: 22px; bottom: 20px; }
+  }
+</style>
+</head>
+<body>
+<main class="deck">
+  <section class="card c1">
+    <div class="pageno">01 / 09</div>
+    <div class="badge">🔥 成长复盘 · 建议收藏</div>
+    <div style="margin:auto 0">
+      <p style="font-size:26px; font-weight:800; opacity:.72; margin-bottom:20px">写给24岁的自己</p>
+      <h1 class="hero">还有两个月<br/>可以<br/><span style="color:#8d2527">一搏</span></h1>
+    </div>
+    <p style="font-size:24px; font-weight:800; opacity:.68">年轻、走运、有机会，就别把自己困住。</p>
+    <div class="watermark">@小张 · 5/11</div>
+  </section>
+
+  <section class="card c2">
+    <div class="pageno">02 / 09</div>
+    <div class="num">01</div>
+    <h2>别急<br/>你已经很快了</h2>
+    <p class="body">十二中考上了，国家奖学金拿了，雅思和马来亚大学也过了。</p>
+    <div class="quote">来点问题怎么了？这一路已经证明：你能把难事啃下来。</div>
+    <div class="watermark">@小张 · 给自己打气</div>
+  </section>
+
+  <section class="card c3">
+    <div class="pageno">03 / 09</div>
+    <div class="num">02</div>
+    <h2>最大的优势<br/>是年轻</h2>
+    <p class="body">24岁，就算再来三年，也还来得及。</p>
+    <div class="quote">别陷进牛角尖。多见人，多做事，多运动，心会重新打开。</div>
+    <div class="watermark">@小张 · 年轻就是筹码</div>
+  </section>
+
+  <section class="card c4">
+    <div class="pageno">04 / 09</div>
+    <div class="num">03</div>
+    <h2>先行动<br/>再补课</h2>
+    <p class="body">快速学习的经验：直接做题，遇到不会再学。</p>
+    <div class="quote">换到人生也是一样：先做事，遇到问题再学。先学是学不完的。</div>
+    <div class="watermark">@小张 · 行动优先</div>
+  </section>
+
+  <section class="card c5">
+    <div class="pageno">05 / 09</div>
+    <div class="num">04</div>
+    <h2>把展示面<br/>做起来</h2>
+    <p class="body">羡慕几千粉丝的人，就别只羡慕。</p>
+    <div class="quote">自媒体是展示面，也是练表达、练胆量、练被看见的地方。</div>
+    <div class="watermark">@小张 · 先发起来</div>
+  </section>
+
+  <section class="card c6">
+    <div class="pageno">06 / 09</div>
+    <div class="num">05</div>
+    <h2>主线要清楚<br/>AI + 实习</h2>
+    <p class="body">冲人工智能，找机会做项目、找实习、积累真实经验。</p>
+    <div class="quote">取乎其上，得乎其中。顺势而为，把时间花在能放大未来的事上。</div>
+    <div class="watermark">@小张 · 做壁垒</div>
+  </section>
+
+  <section class="card c7">
+    <div class="pageno">07 / 09</div>
+    <div class="num">06</div>
+    <h2>感情也要<br/>正常练习</h2>
+    <p class="body">不要一上来就想“一定拿下”，那会让动作变形。</p>
+    <div class="quote">抱着交友态度去表达、去尝试边界。成了很好，失败也长经验。</div>
+    <div class="watermark">@小张 · 别怕丢脸</div>
+  </section>
+
+  <section class="card c8">
+    <div class="pageno">08 / 09</div>
+    <div class="num">07</div>
+    <h2>状态管理<br/>就是战斗力</h2>
+    <p class="body">运动、规律作息、减少消耗。头脑蒙蒙的时候，什么都干不了。</p>
+    <div class="quote">暑期先别耗精力。给自己时间，也给自己机会。</div>
+    <div class="watermark">@小张 · 稳住节奏</div>
+  </section>
+
+  <section class="card c9">
+    <div class="pageno">09 / 09</div>
+    <div style="margin:auto 0">
+      <p style="font-size:26px; font-weight:800; color:#f0c66f; margin-bottom:24px">最后送给自己</p>
+      <h2 class="hero">请主动<br/>迎接困难</h2>
+      <p class="body" style="margin-top:34px; color:#f8eadb">你哪里倒霉了？你已经很走运了。都在吉隆坡留学了，还有什么损失。</p>
+    </div>
+    <div class="chips">
+      <span class="chip dark-chip">去做</span>
+      <span class="chip">去学</span>
+      <span class="chip">去见人</span>
+      <span class="chip">去赚钱</span>
+    </div>
+    <div class="watermark" style="color:rgba(255,250,243,.7)">@小张 · 冲冲冲</div>
+  </section>
+</main>
+</body>
+</html>
